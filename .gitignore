@@ -1,0 +1,16 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Secrets and API keys
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# System files
+.DS_Store
