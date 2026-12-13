@@ -1,4 +1,6 @@
 import streamlit as st
+from dotenv import load_dotenv
+load_dotenv()
 import pandas as pd
 import plotly.express as px
 import requests
